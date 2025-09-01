@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap');
+
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    color: #333;
+    background-color: #FAFAFA;
+}
+
+.category-tag {
+    display: inline-block;
+    padding: 4px 12px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 3px;
+    background-color: #E0E0E0;
+    color: #333;
+}
+
+.category-tag.alert {
+    background-color: #D32F2F;
+    color: white;
+}
+
+.breadcrumb {
+    display: flex;
+    font-size: 12px;
+    color: #757575;
+}
+
+.breadcrumb span {
+    margin: 0 5px;
+}
+
+.section-title {
+    position: relative;
+    padding-bottom: 8px;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 60px;
+    height: 3px;
+    background-color: #D32F2F;
+}
+
+.news-card {
+    transition: transform 0.2s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-3px);
+}
+
+.news-card a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.news-card a:hover {
+    text-decoration: none;
+}
+
+.mobile-menu {
+    transition: transform 0.3s ease;
+    transform: translateX(-100%);
+}
+
+.mobile-menu.active {
+    transform: translateX(0);
+}
+
+@media (max-width: 768px) {
+    .section-title::after {
+        width: 40px;
+    }
+}

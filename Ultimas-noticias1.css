@@ -1,0 +1,133 @@
+/* Tailwind custom colors */
+:root {
+    --header-gray: #333333;
+    --dark-gray: #4A4A4A;
+    --medium-gray: #D1D1D1;
+    --light-gray: #F5F5F5;
+    --alert-red: #D32F2F;
+}
+
+/* General styles */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: var(--dark-gray);
+}
+
+/* Top Bar */
+.bg-header-gray {
+    background-color: var(--header-gray);
+}
+
+/* Header */
+.text-header-gray {
+    color: var(--header-gray);
+}
+.text-dark-gray {
+    color: var(--dark-gray);
+}
+.text-alert-red {
+    color: var(--alert-red);
+}
+.border-medium-gray {
+    border-color: var(--medium-gray);
+}
+.bg-light-gray {
+    background-color: var(--light-gray);
+}
+
+/* Category Tags */
+.category-tag {
+    background-color: var(--light-gray);
+    color: var(--dark-gray);
+    padding: 0.25rem 0.75rem;
+    border-radius: 0.25rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+.category-tag.alert {
+    background-color: var(--alert-red);
+    color: white;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+    font-size: 0.875rem;
+    color: var(--dark-gray);
+}
+.breadcrumb span {
+    color: var(--medium-gray);
+    margin: 0 0.25rem;
+}
+
+/* Section Titles */
+.section-title {
+    color: var(--header-gray);
+    border-bottom: 2px solid var(--alert-red);
+    padding-bottom: 0.25rem;
+    display: inline-block;
+}
+
+/* News Card */
+.news-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.news-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Quote Mark */
+.quote-mark {
+    font-size: 4rem;
+    color: var(--medium-gray);
+    font-family: 'Georgia', serif;
+    line-height: 1;
+}
+
+/* Mobile Menu */
+.mobile-menu {
+    transform: translateX(-100%);
+    transition: transform 0.3s ease-in-out;
+}
+.mobile-menu.active {
+    transform: translateX(0);
+}
+#mobile-menu-overlay.active {
+    display: block;
+}
+
+/* Prose for article content */
+.prose {
+    font-size: 1.125rem;
+    line-height: 1.75;
+}
+.prose h2 {
+    color: var(--header-gray);
+    margin-top: 1.5rem;
+}
+.prose p {
+    margin-bottom: 1rem;
+}
+
+/* G1-specific styles */
+body {
+    background-color: #F7F7F7;
+}
+.container {
+    max-width: 1200px;
+}
+article {
+    border-radius: 4px;
+}
+h1, h2, h3, h4 {
+    font-family: 'Arial', sans-serif;
+    font-weight: 700;
+}
+button, input {
+    border-radius: 4px;
+}
+a:hover {
+    color: var(--alert-red);
+}
